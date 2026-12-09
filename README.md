@@ -1,4 +1,4 @@
-# firefox-profile
+# firefox-config
 
 Versioned Firefox configuration (profile `i026w4c0.default-release`).
 
