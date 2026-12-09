@@ -1,8 +1,11 @@
-// Preferencias de Firefox (se aplican en cada arranque).
-// Agrega aquí tus user_pref(...). No guardes secretos.
+// Firefox preferences (applied on every startup).
+// Add your user_pref(...) entries here. Do not store secrets.
 
-// Permite cargar chrome/userChrome.css y chrome/userContent.css
+// Allow loading chrome/userChrome.css and chrome/userContent.css
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 
-// Intento de desactivar Nova (bloqueado en la app; sin efecto si Firefox lo ignora)
+// UI density: 0 = normal, 1 = compact, 2 = touch
+user_pref("browser.uidensity", 1);
+
+// Attempt to disable Nova (locked in the app; no effect if Firefox ignores it)
 // user_pref("browser.nova.enabled", false);

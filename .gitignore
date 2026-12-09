@@ -1,4 +1,4 @@
-# Lista blanca: solo se versiona la configuración, nunca datos del perfil
+# Allowlist: only configuration is versioned, never profile data
 *
 !.gitignore
 !README.md
