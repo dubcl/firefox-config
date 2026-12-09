@@ -3,7 +3,9 @@
 !.gitignore
 !README.md
 !install.sh
+!install.ps1
 !user.js
+!user-work.js
 !chrome/
 !chrome/*.css
 !containers.json
