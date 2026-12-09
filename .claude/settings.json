@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/logins.json)",
+      "Read(**/key4.db)",
+      "Read(**/cookies.sqlite)",
+      "Read(**/places.sqlite)",
+      "Read(**/formhistory.sqlite)",
+      "Read(**/prefs.js)",
+      "Read(**/sessionstore*)",
+      "Read(**/bookmarks*.html)"
+    ]
+  }
+}

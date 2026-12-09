@@ -28,6 +28,7 @@ Find a profile folder in `about:support` -> Profile Folder, or `about:profiles`.
 - `chrome/userChrome.css`, `chrome/userContent.css`: UI and web content styles
 - `containers.json`: containers
 - `install.sh`, `install.ps1`: installers
+- `AGENTS.md`, `CLAUDE.md`, `context.md`, `.claude/settings.json`: instructions, background and guardrails for AI coding agents
 
 The CSS targets Firefox 162 (Nova redesign); selectors may need adjusting on other versions.
 
