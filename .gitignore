@@ -1,0 +1,9 @@
+# Lista blanca: solo se versiona la configuración, nunca datos del perfil
+*
+!.gitignore
+!README.md
+!install.sh
+!user.js
+!chrome/
+!chrome/*.css
+!containers.json
