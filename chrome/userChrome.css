@@ -1,17 +1,21 @@
-/* Remove UI rounded corners (Nova). Adjust with the Browser Toolbox if something does not apply. */
+/* Remove UI rounded corners (Nova), except tabs, the address bar and toolbar buttons, which use an 8px radius
+   (measured from a reference screenshot). Adjust with the Browser Toolbox if something does not apply. */
 * {
-  --tab-border-radius: 0 !important;
-  --toolbarbutton-border-radius: 0 !important;
-  --urlbar-border-radius: 0 !important;
+  --tab-border-radius: 8px !important;
+  --toolbarbutton-border-radius: 8px !important;
+  --urlbar-border-radius: 8px !important;
   --arrowpanel-border-radius: 0 !important;
   --border-radius-small: 0 !important;
   --border-radius-medium: 0 !important;
   --border-radius-large: 0 !important;
 }
-.tab-background,
-#urlbar-background,
 #nav-bar,
 #TabsToolbar,
 .tabbrowser-tab {
   border-radius: 0 !important;
+}
+
+.tab-background,
+#urlbar-background {
+  border-radius: 8px !important;
 }
